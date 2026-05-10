@@ -1,0 +1,129 @@
+<main class="page-shell about-page">
+  <section class="about-hero">
+    <app-site-header></app-site-header>
+
+    <div class="about-hero-frame">
+      <div class="about-hero-copy">
+        <p class="kicker">About Us</p>
+        <h1>The House Behind the Midnight Cut</h1>
+        <p class="about-intro">
+          L'Atelier creates contemporary heirlooms shaped by patience, rare
+          materials and a quieter definition of luxury. Every collection is
+          designed to feel timeless before it is ever worn.
+        </p>
+
+        <div class="hero-actions">
+          <a routerLink="/" fragment="curation" class="button button-primary">
+            Explore Collections
+          </a>
+          <a routerLink="/" fragment="craft" class="button button-secondary">
+            View the Craft
+          </a>
+        </div>
+      </div>
+
+      <div
+        class="about-hero-image"
+        role="img"
+        aria-label="Diamond necklace against a deep midnight background"
+      ></div>
+    </div>
+  </section>
+
+  <section class="legacy-section">
+    <div class="legacy-heading">
+      <p class="kicker kicker-dark">Our Story</p>
+      <h2>
+        A century of restraint, precision and objects designed to outlast
+        noise.
+      </h2>
+    </div>
+
+    <div class="legacy-layout">
+      <div class="legacy-copy">
+        <p>
+          Founded in 1924, L'Atelier began as a small house devoted to stones
+          with uncommon depth and metalwork of exacting clarity. That approach
+          remains unchanged: fewer pieces, made more carefully, with every
+          decision guided by permanence rather than trend.
+        </p>
+        <p>
+          Our ateliers bring together gem setters, polishers and designers who
+          work in measured steps, refining each contour until the final surface
+          feels effortless. The result is jewelry and timepieces that speak
+          softly, but stay with you.
+        </p>
+      </div>
+
+      <div class="legacy-stats" aria-label="Brand highlights">
+        @for (stat of stats; track stat.label) {
+          <article class="stat-card">
+            <p class="stat-value">{{ stat.value }}</p>
+            <p class="stat-label">{{ stat.label }}</p>
+          </article>
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="principles-section">
+    <div class="principles-heading">
+      <p class="kicker">The Atelier Code</p>
+      <h2>Luxury shaped by restraint, patience and hand-finished detail.</h2>
+    </div>
+
+    <div class="principles-grid">
+      @for (principle of principles; track principle.title) {
+        <article class="principle-card">
+          <h3>{{ principle.title }}</h3>
+          <p>{{ principle.description }}</p>
+        </article>
+      }
+    </div>
+  </section>
+
+  <section id="visit" class="atelier-section">
+    <div class="atelier-image-wrap">
+      <img
+        src="/assets/Crafting.png"
+        alt="Craftsperson shaping a jewelry piece by hand"
+        class="atelier-image"
+      />
+    </div>
+
+    <div class="atelier-copy">
+      <p class="kicker">Inside the Atelier</p>
+      <h2>Every finish is earned by hand.</h2>
+      <p>
+        Before a piece leaves the house, it moves through a sequence of
+        polishing, balancing and final inspection designed to protect both its
+        brilliance and its character.
+      </p>
+      <p>
+        That final handwork is where our collections become unmistakably ours:
+        controlled, luminous and intended to age beautifully.
+      </p>
+      <a routerLink="/" fragment="private-circle" class="text-link">
+        Join the Private Circle
+      </a>
+    </div>
+  </section>
+
+  <section class="about-callout">
+    <p class="kicker">Private Appointments</p>
+    <h2>
+      Visit the house, meet the makers and experience the collections in
+      person.
+    </h2>
+    <p class="callout-copy">
+      For bespoke consultations, collection previews and quiet one-to-one
+      appointments, our team curates every visit with the same care as the
+      pieces themselves.
+    </p>
+    <a routerLink="/" fragment="private-circle" class="button button-primary">
+      Enquire Privately
+    </a>
+  </section>
+
+  <app-site-footer></app-site-footer>
+</main>

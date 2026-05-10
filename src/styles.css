@@ -1,16 +1,35 @@
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Serif:wght@400;500;600&display=swap");
 
+:root {
+  --bg-deep: #071121;
+  --bg-darker: #040a15;
+  --bg-blue: #0b2e57;
+  --ink-light: #f1ede7;
+  --ink-muted: rgba(241, 237, 231, 0.68);
+  --ink-dark: #111827;
+  --ink-dark-muted: rgba(17, 24, 39, 0.66);
+  --paper: #f4f0ea;
+  --line-light: rgba(255, 255, 255, 0.18);
+  --line-dark: rgba(17, 24, 39, 0.14);
+}
+
 html,
 body {
   margin: 0;
   min-height: 100%;
   background: #050b18;
+  scroll-behavior: smooth;
 }
 
 body {
   font-family: "Inter", sans-serif;
+  color: var(--ink-light);
 }
 
 * {
   box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
 }

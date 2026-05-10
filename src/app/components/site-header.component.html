@@ -1,0 +1,23 @@
+<header class="topbar">
+  <div class="nav-group nav-group-left">
+    @for (item of navItems; track item.label) {
+      <a [routerLink]="item.route" [fragment]="item.fragment" class="nav-link">
+        {{ item.label }}
+      </a>
+    }
+  </div>
+
+  <a routerLink="/" class="brand">L'ATELIER</a>
+
+  <div class="nav-group nav-group-right">
+    <button type="button" class="icon-link" aria-label="Search">
+      <span class="icon icon-search"></span>
+    </button>
+    <button type="button" class="icon-link" aria-label="Account">
+      <span class="icon icon-user"></span>
+    </button>
+    <button type="button" class="icon-link" aria-label="Shopping bag">
+      <span class="icon icon-bag"></span>
+    </button>
+  </div>
+</header>

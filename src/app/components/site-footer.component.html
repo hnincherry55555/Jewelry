@@ -1,0 +1,17 @@
+<footer class="footer">
+  <a routerLink="/" class="brand brand-footer">L'ATELIER</a>
+
+  <nav class="footer-nav" aria-label="Footer links">
+    @for (item of footerLinks; track item) {
+      <a href="#">{{ item }}</a>
+    }
+  </nav>
+
+  <div class="socials" aria-label="Social links">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <p class="copyright">© {{ year }} L'Atelier. All rights reserved.</p>
+</footer>
