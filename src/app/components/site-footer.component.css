@@ -1,0 +1,74 @@
+:host {
+  display: block;
+}
+
+.footer {
+  width: min(100%, 1440px);
+  margin: 0 auto;
+  padding: 26px 16px 34px;
+  text-align: center;
+  background: var(--bg-darker);
+}
+
+.brand {
+  font-family: "Noto Serif", serif;
+  color: var(--ink-light);
+  text-decoration: none;
+  letter-spacing: 0.42em;
+}
+
+.brand-footer {
+  display: inline-block;
+  margin-bottom: 18px;
+  font-size: 0.72rem;
+}
+
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 18px;
+}
+
+.footer-nav a {
+  font-family: "Inter", sans-serif;
+  color: rgba(241, 237, 231, 0.64);
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.62rem;
+}
+
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 18px 0 14px;
+}
+
+.socials span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(241, 237, 231, 0.56);
+}
+
+.copyright {
+  font-family: "Inter", sans-serif;
+  margin: 0;
+  color: rgba(241, 237, 231, 0.36);
+  font-size: 0.52rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 640px) {
+  .footer {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .footer-nav a {
+    font-size: 0.56rem;
+  }
+}

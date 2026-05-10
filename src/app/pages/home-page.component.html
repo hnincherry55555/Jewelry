@@ -1,0 +1,143 @@
+<main class="page-shell">
+  <section class="hero">
+    <app-site-header></app-site-header>
+
+    <div class="hero-banner">
+      <div class="hero-copy">
+        <p class="kicker">The essence of restrained luxury</p>
+        <h1>
+          <span>The Radiance of</span>
+          <span>Silence</span>
+        </h1>
+        <p class="hero-text">
+          <span>Discover a world where timeless elegance meets the depth of</span>
+          <span>the night. Masterfully crafted jewelry for those who find</span>
+          <span>beauty in the shadows.</span>
+        </p>
+        <div class="hero-actions">
+          <a routerLink="/" fragment="curation" class="button button-primary">
+            Explore Collection
+          </a>
+          <a routerLink="/about" class="button button-secondary">The Story</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="curation" class="curation">
+    <div class="gallery-layout">
+      <div class="gallery-column gallery-column-left">
+        <article class="product-card card-earrings">
+          <div class="media-frame media-frame-earrings">
+            <img
+              [src]="products[0].image"
+              [alt]="products[0].alt"
+              class="product-image"
+            />
+          </div>
+          <div class="product-meta">
+            <h3>{{ products[0].title }}</h3>
+            <p>{{ products[0].detail }}</p>
+          </div>
+        </article>
+
+        <article class="story-block">
+          <h2>Curated Mastery</h2>
+          <p class="story-text">
+            Every piece tells a story of geological patience and human
+            precision. Our collections are curated to reflect the dual nature of
+            light and shadow.
+          </p>
+          <a routerLink="/" fragment="curation" class="story-link">
+            View All Collections
+          </a>
+        </article>
+      </div>
+
+      <div class="gallery-column gallery-column-right">
+        <article class="product-card card-ring">
+          <div class="media-frame media-frame-ring">
+            <img
+              [src]="products[1].image"
+              [alt]="products[1].alt"
+              class="product-image"
+            />
+          </div>
+          <div class="product-meta">
+            <h3>{{ products[1].title }}</h3>
+            <p>{{ products[1].detail }}</p>
+          </div>
+        </article>
+
+        <div class="gallery-subgrid">
+          <article class="product-card card-bangle">
+            <div class="media-frame media-frame-bangle">
+              <img
+                [src]="products[2].image"
+                [alt]="products[2].alt"
+                class="product-image"
+              />
+            </div>
+            <div class="product-meta">
+              <h3>{{ products[2].title }}</h3>
+              <p>{{ products[2].detail }}</p>
+            </div>
+          </article>
+
+          <article class="product-card card-watch">
+            <div class="media-frame media-frame-watch">
+              <img
+                [src]="products[3].image"
+                [alt]="products[3].alt"
+                class="product-image"
+              />
+            </div>
+            <div class="product-meta">
+              <h3>{{ products[3].title }}</h3>
+              <p>{{ products[3].detail }}</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="craft" class="craft-section">
+    <div class="craft-image-wrap">
+      <img
+        src="/assets/Crafting.png"
+        alt="Artisan working by hand on a jewelry piece"
+        class="craft-image"
+      />
+    </div>
+
+    <div class="craft-divider" aria-hidden="true"></div>
+
+    <div class="craft-copy">
+      <p class="kicker">Our Heritage</p>
+      <h2>Carved by Time, Finished by Hand</h2>
+      <p>
+        Founded in 1924, L'Atelier has spent a century perfecting the art of
+        the 'Midnight Cut'&mdash;a secret technique that allows diamonds to
+        capture the faintest moonlight. Our artisans treat every gemstone not
+        as a product, but as a legacy being passed from the earth to you.
+      </p>
+      <a routerLink="/about" class="text-link">The Art of Craftsmanship</a>
+    </div>
+  </section>
+
+  <section id="private-circle" class="private-circle">
+    <p class="private-title">The Atelier Private Circle</p>
+    <p class="private-copy">
+      Receive collection reveals, invitations, early access and editorial notes
+      shaped for collectors with a quieter eye.
+    </p>
+
+    <form class="newsletter" aria-label="Join newsletter">
+      <input type="email" placeholder="Your email address" />
+      <button type="button">Join</button>
+    </form>
+  </section>
+
+  <app-site-footer></app-site-footer>
+</main>
